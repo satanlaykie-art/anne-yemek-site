@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <title>Anne, Akşam Ne Yemek Yapacaksın?</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #f0fff4;
+      color: #2d3748;
+      text-align: center;
+      padding: 60px 20px;
+      margin: 0;
+    }
+
+    h1 {
+      color: #2f855a;
+      font-size: 2em;
+    }
+
+    #yemek {
+      font-size: 1.8em;
+      margin: 40px 0;
+      color: #2d3748;
+    }
+
+    button {
+      background-color: #38a169;
+      border: none;
+      padding: 15px 25px;
+      font-size: 1em;
+      cursor: pointer;
+      border-radius: 8px;
+      color: white;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background-color: #2f855a;
+    }
+
+    footer {
+      margin-top: 60px;
+      font-size: 0.9em;
+      color: #718096;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Anne, akşam ne proteinli yemek yapacaksın?</h1>
+  <div id="yemek">🍗</div>
+  <button onclick="yeniYemek()">Yeni Öneri</button>
+
+  <footer>Hazırlayan: Bir Sporcu 💪</footer>
+
+  <script>
+    const yemekler = [
+      "Izgara tavuk göğsü + kinoa salatası",
+      "Fırında somon + haşlanmış brokoli",
+      "Dana bonfile + esmer pirinç",
+      "Tavuk sote + nohutlu sebze yemeği",
+      "Hindi köftesi + avokadolu salata",
+      "Ton balıklı yeşil salata + haşlanmış yumurta",
+      "Fırında yumurtalı sebze frittata",
+      "Yoğurtlu nohut + haşlanmış tavuk",
+      "Proteinli sebze çorbası + tam buğday ekmeği",
+      "Zeytinyağlı mercimek + ızgara tavuk"
+    ];
+
+    function yeniYemek() {
+      const rastgele = yemekler[Math.floor(Math.random() * yemekler.length)];
+      document.getElementById("yemek").textContent = rastgele;
+    }
+
+    // Sayfa açıldığında otomatik göster
+    yeniYemek();
+  </script>
+
+</body>
+</html>
